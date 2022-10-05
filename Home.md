@@ -1,4 +1,4 @@
 クラシックなホームページの感覚で作っていきたいと思います。
 
 ### 更新履歴  
-20221005|[セロー250(DG17J)](https://github.com/hampeson/life/wiki/%E3%82%BB%E3%83%AD%E3%83%BC250(DG17J)):ZETAスクリーンなどの記載を追加
+20221005|[セロー250(DG17J)](https://github.com/hampeson/life/wiki/%E3%82%BB%E3%83%AD%E3%83%BC250(DG17J)#zeta%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3202209-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%8B%E3%82%89%E4%BA%A4%E6%8F%9B):ZETAスクリーンなどの記載を追加
