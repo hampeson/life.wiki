@@ -1,1 +1,1 @@
-ツーリング記録
+[ツーリング記録](https://github.com/hampeson/life/wiki/%5B%E3%83%84%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%5D%E4%B8%AD%E6%9D%91%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%98%E3%83%AA%E3%83%B3%E3%82%B0%E5%8D%9A%E7%89%A9%E9%A4%A8(20220810~11))
